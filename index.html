@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="A dated, public forecasting record: every forecast is locked when made, judged when it comes due, and scored in public, misses included.">
+<title>Forecasts</title>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the forecasts</a>
+<header class="mast"><div class="wrap"><a class="logo-link" id="logo" href="./" aria-label="Forecasts, home"></a></div></header>
+<main id="main" class="wrap page fcpage" tabindex="-1">
+  <noscript><p class="errbox">This page needs JavaScript to show the forecasts. They are plain files in the repository: <code>index.json</code>, <code>batches/</code> and <code>judgements/</code>.</p></noscript>
+  <div id="app"><p class="fc-empty" role="status">Opening the forecasts…</p></div>
+</main>
+<footer class="foot"><div class="wrap" id="foot"></div></footer>
+<script src="site.js"></script>
+</body>
+</html>
